@@ -92,7 +92,7 @@ deve aumentar ao menos 50% dos meus acessos/vendas do meu serviço
 ## Riscos 
 - Não cumprimento do prazo: <br> Devido a imprevistos relacionados a equipe, o não cumprimento do prazo é determinado como risco nível alto, sendo algo que impacta diretamente a nossa relação com o cliente
 
-- Adoecimento de um integrante: <br> Como citado no não cumprimento do prazo, é necessário algum tipo de contato "Emergência", caso aconteça algum imprevisto com os integrantes, para que não haja descumprimento do prazo.
+- Adoecimento de um integrante: <br> Como citado no não cumprimento do prazo, é necessário algum tipo de contato "Emergência", caso aconteça algum imprevisto com os integrantes, para que não haja descumprimento do prazo, sendo determinado como risco nível alto.
 
 - Não cumprimento do Objetivo: <br> Sair da premissa/objetivo solicitado é algo que desqualifica a nosso trabalho, sendo necessário fazer revisões antes de começar o projeto, sendo determinado como risco nível médio.
 
