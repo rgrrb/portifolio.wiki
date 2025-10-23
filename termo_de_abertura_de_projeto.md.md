@@ -31,8 +31,7 @@
 
 ## Objetivo
 
-- O objeto é a criação de Landing Page que possa exibir o histórico da minha evolução e habilidades com demonstrações desenvolvidas, portanto,
-deve aumentar ao menos 50% dos meus acessos/vendas do meu serviço
+- Criação de Landing Page que deve aumentar em ao menos 50% os acessos a minha página no github/Linkedin, dentro de até 3 meses após a entrega
 
 # Justificativa do Projeto
 
@@ -55,11 +54,27 @@ deve aumentar ao menos 50% dos meus acessos/vendas do meu serviço
   <tbody>
     <tr>
       <td>Realização do Termo de Abertura do Projeto</td>
-      <td>23/10/2025</td>
+      <td>25/10/2025</td>
+    </tr>
+   <tr>
+      <td>Criação do Header</td>
+      <td>26/10/2025</td>
     </tr>
 <tr>
-      <td>Criação do HTML/CSS</td>
-      <td>23/10/2025</td>
+      <td>Criação da Seção 1</td>
+      <td>27/10/2025</td>
+    </tr>
+<tr>
+      <td>Criação da Seção 2</td>
+      <td>28/10/2025</td>
+    </tr>
+<tr>
+      <td>Criação da Seção 3</td>
+      <td>29/10/2025</td>
+    </tr>
+<tr>
+      <td>Criação do Footer</td>
+      <td>30/10/2025</td>
     </tr>
     <tr>
     </tr>
