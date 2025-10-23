@@ -86,7 +86,7 @@ deve aumentar ao menos 50% dos meus acessos/vendas do meu serviço
 - Deploy Github Pages
 
 ## Premissas e restrições
-- O projeto deve ser realizado dentro do prazo de 4 horas
+- O projeto deve ser realizado dentro do prazo de 5 horas
 - O projeto deve ser realizado dentro da estrutura solicitada
 
 ## Riscos 
@@ -98,8 +98,8 @@ deve aumentar ao menos 50% dos meus acessos/vendas do meu serviço
 
 ## Fluxo de Caixa do Projeto
 
-- Desenvolvedor Front-end Salário/Hora: R$37,50
-- Roger Ribeiro - Desenvolvedor Front-end : 35 horas totalizando R$1312,50
+- Desenvolvedor Front-end Salário/Hora: R$25,50
+- Roger Ribeiro - Desenvolvedor Front-end : 5 horas Totalizando R$127,5
 
 
 
